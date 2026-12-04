@@ -46,7 +46,7 @@ export function EnvelopesScreen({ workspaceId }: Props) {
   if (state && !state.started) {
     return (
       <PageContainer size="md">
-        <h1 className="text-2xl font-semibold tracking-tight">Envelopes</h1>
+        <h1 className="text-2xl font-medium tracking-tight">Envelopes</h1>
         <p className="mt-2 text-sm text-[var(--muted-foreground)]">
           Share the money in your cash, bank and wallet accounts out into envelopes, one per category, and spend from them.
           Money without an envelope is Ready to assign; income adds to it, and card spending is kept back for the card.
@@ -65,7 +65,7 @@ export function EnvelopesScreen({ workspaceId }: Props) {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Envelopes</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Envelopes</h1>
       {state ? (
         <>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">Spending since {state.since} comes out of its category&apos;s envelope.</p>

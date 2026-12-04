@@ -200,7 +200,7 @@ export function AppShell({ user, workspaces, children }: Props) {
         sidebar={{
           brand: (
             <SidebarBrand
-              logo={<span className="font-mono text-[0.625rem] font-bold tracking-[0.04em]">NL</span>}
+              logo={<span className="font-mono text-[0.75rem] font-medium tracking-[0.04em]">NL</span>}
               title="Noirly"
               subtitle="Ledger"
             />
@@ -217,7 +217,7 @@ export function AppShell({ user, workspaces, children }: Props) {
                   className={workspaceLinkClass(isPersonalRoute || pathname === "/home")}
                 >
                   <span className="truncate">{personal.name}</span>
-                  <span className="meta shrink-0 text-[0.5625rem]">personal</span>
+                  <span className="meta shrink-0 text-[0.75rem]">personal</span>
                 </Link>
               ) : null}
               {teams.map((workspace) => {
@@ -231,7 +231,7 @@ export function AppShell({ user, workspaces, children }: Props) {
                     className={workspaceLinkClass(active)}
                   >
                     <span className="truncate">{workspace.name}</span>
-                    <span className="meta shrink-0 text-[0.5625rem]">{PURPOSE_LABEL[(workspace.purpose === "personal" ? "team" : workspace.purpose)].toLowerCase()}</span>
+                    <span className="meta shrink-0 text-[0.75rem]">{PURPOSE_LABEL[(workspace.purpose === "personal" ? "team" : workspace.purpose)].toLowerCase()}</span>
                   </Link>
                 );
               })}
@@ -244,7 +244,7 @@ export function AppShell({ user, workspaces, children }: Props) {
               <Avatar name={user.displayName} />
               <div className="flex min-w-0 flex-1 flex-col leading-tight">
                 <p className="truncate text-[0.8125rem] font-medium">{user.displayName}</p>
-                <p className="meta truncate text-[0.625rem]">{user.email}</p>
+                <p className="meta truncate text-[0.75rem]">{user.email}</p>
               </div>
               <SignOutButton />
             </div>
@@ -252,7 +252,7 @@ export function AppShell({ user, workspaces, children }: Props) {
         }}
         header={{
           breadcrumb,
-          brand: <p className="font-display text-sm font-semibold tracking-tight">Ledger</p>,
+          brand: <p className="font-display text-sm font-medium tracking-tight">Ledger</p>,
           onCommandClick: openCommandPalette,
           actions: (
             <>

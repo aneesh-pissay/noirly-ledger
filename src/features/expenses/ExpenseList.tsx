@@ -25,7 +25,7 @@ export function ExpenseList({ workspaceId }: Props) {
     <PageContainer size="md">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Expenses</h1>
+          <h1 className="text-2xl font-medium tracking-tight">Expenses</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             Team expenses against budget pools.
           </p>
@@ -41,7 +41,7 @@ export function ExpenseList({ workspaceId }: Props) {
           <li key={txn.id} className="flex items-center justify-between gap-3 px-4 py-3">
             <div>
               <p className="text-sm text-[var(--foreground)]">{txn.note || "Expense"}</p>
-              <p className="font-mono text-[11px] text-[var(--muted-foreground)]">
+              <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 {txn.date} · {poolName.get(txn.budgetPoolId ?? "") ?? "Pool"} ·{" "}
                 {txn.isPosted ? "posted" : "pending"}
               </p>

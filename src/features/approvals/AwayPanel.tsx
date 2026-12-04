@@ -56,7 +56,7 @@ export function AwayPanel({ workspaceId, currentUserId, isOwner }: { workspaceId
             <li key={d.id} data-delegation={d.fromName} className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
               <span>
                 {d.fromUserId === currentUserId ? "You" : d.fromName} → {d.toUserId === currentUserId ? "you" : d.toName}
-                <span className="ml-2 font-mono text-[11px] text-[var(--muted-foreground)]">
+                <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {d.startsOn} to {d.endsOn} · {d.state}{d.note ? ` · ${d.note}` : ""}
                 </span>
               </span>
@@ -94,7 +94,7 @@ export function AwayPanel({ workspaceId, currentUserId, isOwner }: { workspaceId
           <input aria-label="Last day away" type="date" required value={endsOn} onChange={(e) => setEndsOn(e.target.value)} className={`${field} ml-1`} />
         </label>
         <input aria-label="Note" maxLength={200} placeholder="Note (optional)" value={note} onChange={(e) => setNote(e.target.value)} className={`${field} min-w-0 flex-1`} />
-        <button type="submit" disabled={create.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+        <button type="submit" disabled={create.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
           Set cover
         </button>
       </form>

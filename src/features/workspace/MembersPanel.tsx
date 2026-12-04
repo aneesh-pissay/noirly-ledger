@@ -108,7 +108,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage, canInvite 
             <button
               type="button"
               onClick={() => inviteMutation.mutate()}
-              className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]"
+              className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]"
             >
               Generate link
             </button>
@@ -137,7 +137,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage, canInvite 
 
       <section className="overflow-hidden surface grain rounded-[var(--r-lg)]">
         <table className="w-full text-left text-sm">
-          <thead className="font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+          <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <tr className="border-b border-[var(--hairline)]">
               <th className="px-4 py-3">Member</th>
               <th className="px-4 py-3">Role</th>
@@ -171,7 +171,7 @@ export function MembersPanel({ workspaceId, currentUserId, canManage, canInvite 
                       ))}
                     </select>
                   ) : (
-                    <span className="font-mono text-xs uppercase text-[var(--muted-foreground)]">
+                    <span className="font-mono text-xs text-[var(--muted-foreground)]">
                       {member.customRoleName ?? member.role}
                     </span>
                   )}

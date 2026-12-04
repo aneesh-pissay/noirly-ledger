@@ -16,7 +16,7 @@ export function FlowSettingsScreen({ initialWorkspaceId }: { initialWorkspaceId:
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Noirly Flow</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Noirly Flow</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">Put bills to pay, and free trials ending or dates to cancel by, on your Flow task list. Ledger makes each task a few days ahead, completes it when the bill is paid here, and cancels it if the bill goes away. Each workspace links on its own, as you.</p>
       {(workspaces.data?.workspaces.length ?? 0) > 1 ? (
         <label className="mt-4 flex items-center gap-2 text-sm">
@@ -63,7 +63,7 @@ function LinkForm({ workspaceId, flowUrl, link }: { workspaceId: string; flowUrl
         <section aria-label="Flow link" data-flow-link className={`surface grain rounded-[var(--r-lg)] p-4 text-sm ${link.paused ? "opacity-70" : ""}`}>
           <p className="font-medium">
             Linked to {link.flowWorkspaceName}{link.flowProjectName ? ` · ${link.flowProjectName}` : " · Inbox"}
-            {link.paused ? <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">paused</span> : null}
+            {link.paused ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">paused</span> : null}
           </p>
           <p className="mt-1 text-xs text-[var(--muted-foreground)]">Token ending {link.tokenHint} · {link.openTasks} open task{link.openTasks === 1 ? "" : "s"}</p>
           {link.lastSyncAt ? (

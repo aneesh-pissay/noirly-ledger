@@ -49,7 +49,7 @@ function PayRow({ workspaceId, row, currency }: { workspaceId: string; row: { cl
         </select>
         <input aria-label="Reference" maxLength={120} placeholder="Reference (UTR, note…)" value={reference} onChange={(e) => setReference(e.target.value)} className={`${field} min-w-0 flex-1`} />
         <input aria-label="Paid on" type="date" required value={paidOn} onChange={(e) => setPaidOn(e.target.value)} className={field} />
-        <button type="submit" disabled={pay.isPending} className="h-9 rounded-md bg-[var(--accent)] px-3 text-xs font-semibold text-[var(--accent-ink)]">
+        <button type="submit" disabled={pay.isPending} className="h-9 rounded-md bg-[var(--accent)] px-3 text-xs font-medium text-[var(--accent-ink)]">
           Record payout
         </button>
       </form>
@@ -79,7 +79,7 @@ export function ReimbursementsScreen({ workspaceId, currentUserId, baseCurrency 
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Reimbursements</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Reimbursements</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Expenses paid out of pocket. Tick &ldquo;pay me back&rdquo; when submitting one; once approved it&apos;s owed until a payout is recorded.
       </p>
@@ -122,14 +122,14 @@ export function ReimbursementsScreen({ workspaceId, currentUserId, baseCurrency 
             <li key={r.id} data-reimbursement={r.note ?? "Expense"} className="surface grain flex flex-wrap items-start justify-between gap-3 rounded-[var(--r-lg)] p-3">
               <div>
                 <p className="text-sm">{r.note || "Expense"}</p>
-                <p className="mt-1 font-mono text-[11px] text-[var(--muted-foreground)]">
+                <p className="mt-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {canPay ? `${r.claimantName} · ` : ""}{r.date} · {STATUS_LABEL[r.status]}{r.paidOn ? ` on ${r.paidOn}` : ""}
                 </p>
               </div>
               <div className="text-right">
                 <MoneyText amountMinor={r.amountMinor} currency={r.currency} />
                 {r.spentCurrency !== r.currency ? (
-                  <p className="font-mono text-[11px] text-[var(--muted-foreground)]">
+                  <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                     spent <MoneyText amountMinor={r.spentMinor} currency={r.spentCurrency} />
                   </p>
                 ) : null}
@@ -148,7 +148,7 @@ export function ReimbursementsScreen({ workspaceId, currentUserId, baseCurrency 
               <li key={p.id} data-payout={p.claimantName} className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
                 <span className={p.undoneAt ? "line-through opacity-60" : ""}>
                   {p.paidByName} paid {p.claimantName}
-                  <span className="ml-2 font-mono text-[11px] text-[var(--muted-foreground)]">
+                  <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                     {p.paidOn} · {PAYOUT_METHOD_LABEL[p.method]}{p.reference ? ` · ${p.reference}` : ""} · {p.count} expense{p.count === 1 ? "" : "s"}
                   </span>
                 </span>

@@ -57,7 +57,7 @@ export function GoalsScreen({ workspaceId, baseCurrency }: Props) {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Savings goals</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Savings goals</h1>
       <form
         className="mt-6 grid gap-3 surface grain rounded-[var(--r-lg)] p-4 sm:grid-cols-3"
         onSubmit={(event) => {

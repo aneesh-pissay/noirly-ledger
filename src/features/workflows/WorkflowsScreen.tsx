@@ -167,14 +167,14 @@ export function WorkflowsScreen({ workspaceId, kind, baseCurrency, canManage }: 
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Workflows</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Workflows</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">When something happens and it fits your conditions, Ledger does the rest: tells people, tags or files the transaction, or leaves a comment. What a workflow changes never sets one off again.</p>
 
       <section aria-label="Workflows" className="mt-6 space-y-3">
         {list.length ? list.map((w) => (
           <article key={w.id} data-workflow={w.name} className={`surface grain rounded-[var(--r-lg)] p-4 text-sm ${w.enabled ? "" : "opacity-60"}`}>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <p className="font-medium">{w.name}{w.enabled ? null : <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">off</span>}</p>
+              <p className="font-medium">{w.name}{w.enabled ? null : <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">off</span>}</p>
               {canManage ? (
                 <span className="flex gap-3 text-xs text-[var(--muted-foreground)]">
                   <button type="button" className="underline" disabled={change.isPending} onClick={() => change.mutate(() => api.updateWorkflow(workspaceId, w.id, { name: w.name, enabled: !w.enabled, trigger: w.trigger, conditions: w.conditions, actions: w.actions }))}>{w.enabled ? "Turn off" : "Turn on"}</button>
@@ -253,7 +253,7 @@ export function WorkflowsScreen({ workspaceId, kind, baseCurrency, canManage }: 
               </div>
             ))}
             {draft.actions.length < 5 ? <button type="button" className="text-xs text-[var(--muted-foreground)] underline" onClick={() => setDraft({ ...draft, actions: [...draft.actions, blankAction("notify")] })}>Add an action</button> : null}
-            <p className="text-[11px] text-[var(--muted-foreground)]">Messages can use {PLACEHOLDERS.map((p) => `{{${p}}}`).join(" ")}.</p>
+            <p className="text-[0.75rem] text-[var(--muted-foreground)]">Messages can use {PLACEHOLDERS.map((p) => `{{${p}}}`).join(" ")}.</p>
           </fieldset>
           <div className="flex gap-2">
             <Button type="submit" disabled={save.isPending}>{editingId ? "Save workflow" : "Add workflow"}</Button>

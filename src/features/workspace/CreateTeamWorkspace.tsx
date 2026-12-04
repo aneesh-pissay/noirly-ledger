@@ -54,7 +54,7 @@ export function CreateTeamWorkspace() {
               <input type="radio" name="purpose" value={value} checked={purpose === value} onChange={() => setPurpose(value)} className="mt-1" />
               <span>
                 {PURPOSE_LABEL[value]}
-                <span className="block text-[0.6875rem] text-[var(--muted-foreground)]">{PURPOSE_DESCRIPTION[value]}</span>
+                <span className="block text-[0.75rem] text-[var(--muted-foreground)]">{PURPOSE_DESCRIPTION[value]}</span>
               </span>
             </label>
           ))}

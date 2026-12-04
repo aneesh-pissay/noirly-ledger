@@ -84,7 +84,7 @@ export function CustomRoles({ workspaceId }: { workspaceId: string }) {
             onChange={(e) => setName(e.target.value)}
             className="h-10 flex-1 rounded-lg border border-[var(--hairline)] bg-[var(--surface-2)] px-3 text-sm"
           />
-          <button type="submit" disabled={create.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+          <button type="submit" disabled={create.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
             Add role
           </button>
         </div>

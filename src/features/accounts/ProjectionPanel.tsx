@@ -70,7 +70,7 @@ export function ProjectionPanel({ workspaceId }: { workspaceId: string }) {
                 </span>
                 <span>
                   {data.through} <MoneyText amountMinor={account.projectedMinor} currency={account.currency} />
-                  {isLiability(account.kind) ? <span className="text-[11px] text-[var(--muted-foreground)]"> owed</span> : null}
+                  {isLiability(account.kind) ? <span className="text-[0.75rem] text-[var(--muted-foreground)]"> owed</span> : null}
                 </span>
                 {dips ? (
                   <p role="note" className="w-full text-xs text-[var(--balance-negative)]">

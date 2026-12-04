@@ -19,7 +19,7 @@ export function NotificationSettingsScreen({ initialWorkspaceId }: { initialWork
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Notifications</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Notifications</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">Choose what you hear about and how, for each workspace: in Ledger, by email, or not at all. Thresholds are yours alone; others in the workspace set their own.</p>
       {(workspaces.data?.workspaces.length ?? 0) > 1 ? (
         <label className="mt-4 flex items-center gap-2 text-sm">

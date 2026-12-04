@@ -123,7 +123,7 @@ function DetailsBody({ workspaceId, transaction, categoryName, accountName, proj
       ) : null}
 
       <section aria-label="Files">
-        <h3 className="text-xs uppercase tracking-wide text-[var(--muted-foreground)]">Files</h3>
+        <h3 className="text-xs text-[var(--muted-foreground)]">Files</h3>
         {transaction.receiptUrl ? (
           <a href={transaction.receiptUrl} target="_blank" rel="noreferrer" className="mt-2 block text-sm underline">Receipt</a>
         ) : null}
@@ -155,7 +155,7 @@ function DetailsBody({ workspaceId, transaction, categoryName, accountName, proj
       </section>
 
       <section aria-label="Comments">
-        <h3 className="text-xs uppercase tracking-wide text-[var(--muted-foreground)]">Comments</h3>
+        <h3 className="text-xs text-[var(--muted-foreground)]">Comments</h3>
         <ul className="mt-2 space-y-2 text-sm">
           {(data?.comments ?? []).map((c) => (
             <li key={c.id} className="rounded-lg bg-[var(--surface-2)] px-3 py-2">
@@ -174,7 +174,7 @@ function DetailsBody({ workspaceId, transaction, categoryName, accountName, proj
       </section>
 
       <section aria-label="History">
-        <h3 className="text-xs uppercase tracking-wide text-[var(--muted-foreground)]">History</h3>
+        <h3 className="text-xs text-[var(--muted-foreground)]">History</h3>
         <ul className="mt-2 space-y-2 text-sm">
           {(data?.history ?? []).map((entry) => (
             <li key={entry.id} data-history={entry.action}>

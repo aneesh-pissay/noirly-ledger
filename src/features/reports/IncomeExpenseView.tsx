@@ -72,7 +72,7 @@ export function IncomeExpenseView({ workspaceId, query, transactionsHref }: { wo
           <DownloadCsv name={`income-vs-expense-${query.from}_${query.to}`} columns={COLUMNS} rows={data.rows} currency={data.baseCurrency} />
         </div>
         <table aria-label="Income vs expense by period" className="w-full text-sm">
-          <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+          <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <tr className="border-b border-[var(--hairline)]">
               {COLUMNS.map((c) => (
                 <th key={c.key} className={`px-4 py-2 ${c.key === "label" ? "text-left" : "text-right"}`}>{c.label}</th>
@@ -96,7 +96,7 @@ export function IncomeExpenseView({ workspaceId, query, transactionsHref }: { wo
             ))}
           </tbody>
           <tfoot className="font-mono tabular-nums">
-            <tr className="border-t border-[var(--hairline)] font-semibold">
+            <tr className="border-t border-[var(--hairline)] font-medium">
               <td className="px-4 py-2 font-sans">Total</td>
               <td className="px-4 py-2 text-right">{money(t.incomeMinor)}</td>
               <td className="px-4 py-2 text-right">{money(t.expenseMinor)}</td>

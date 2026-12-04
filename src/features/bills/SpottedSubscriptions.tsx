@@ -55,7 +55,7 @@ export function SpottedSubscriptions({ workspaceId }: Props) {
               </span>
               <span className="text-right font-mono tabular-nums">
                 {money(s.monthlyMinor, s.currency)}
-                <span className="block text-[11px] text-[var(--muted-foreground)]">a month</span>
+                <span className="block text-[0.75rem] text-[var(--muted-foreground)]">a month</span>
               </span>
               <span className="flex items-center gap-3">
                 {s.active ? <Button disabled={busy} onClick={() => track.mutate(s.key)}>Track</Button> : null}

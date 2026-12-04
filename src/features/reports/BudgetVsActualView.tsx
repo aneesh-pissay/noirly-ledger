@@ -24,7 +24,7 @@ const COLUMNS: ReportColumn[] = [
 
 function StatusBadge({ p }: { p: BudgetPeriodResult }) {
   const tone = p.status === "over" ? "bg-[var(--balance-negative)]/15 text-[var(--balance-negative)]" : p.status === "near" ? "bg-[var(--accent)]/15 text-[var(--accent)]" : "bg-[var(--balance-positive)]/15 text-[var(--balance-positive)]";
-  return <span className={`rounded px-1.5 py-0.5 font-mono text-[10px] uppercase ${tone}`}>{p.status === "over" ? "Over" : p.status === "near" ? "Near" : "Under"}</span>;
+  return <span className={`rounded px-1.5 py-0.5 font-mono text-[0.75rem] ${tone}`}>{p.status === "over" ? "Over" : p.status === "near" ? "Near" : "Under"}</span>;
 }
 
 /**
@@ -90,14 +90,14 @@ export function BudgetVsActualView({ workspaceId, query }: { workspaceId: string
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <p className="text-sm font-medium">
                 {b.name}
-                <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">{PERIOD_LABEL[b.period]}</span>
+                <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">{PERIOD_LABEL[b.period]}</span>
               </p>
               <p className={`font-mono text-sm tabular-nums ${b.totals.varianceMinor < 0 ? "text-[var(--balance-negative)]" : ""}`}>
                 {money(b.totals.spentMinor)} of {money(b.totals.limitMinor)} · {left(b.totals.varianceMinor)}
               </p>
             </div>
             <table aria-label={`${b.name} by period`} className="mt-3 w-full text-xs">
-              <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+              <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 <tr>
                   <th className="py-1 text-left">Period</th>
                   <th className="py-1 text-right">Budgeted</th>

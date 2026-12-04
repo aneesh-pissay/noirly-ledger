@@ -91,7 +91,7 @@ export function NetWorthView({ workspaceId, query }: { workspaceId: string; quer
         </div>
         {nw.movers.length ? (
           <table aria-label="Accounts by effect on net worth" className="w-full text-sm">
-            <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+            <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
               <tr className="border-b border-[var(--hairline)]">
                 <th className="px-4 py-2 text-left">Account</th>
                 <th className="px-4 py-2 text-right">Start</th>
@@ -144,7 +144,7 @@ export function NetWorthView({ workspaceId, query }: { workspaceId: string; quer
               <DownloadCsv name={`debt-progress-${query.from}_${query.to}`} columns={DEBT_COLUMNS} rows={debt.debts} currency={data.baseCurrency} />
             </div>
             <table aria-label="Debt progress" className="w-full text-sm">
-              <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+              <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 <tr className="border-b border-[var(--hairline)]">
                   <th className="px-4 py-2 text-left">Debt</th>
                   <th className="px-4 py-2 text-right">At start</th>
@@ -169,7 +169,7 @@ export function NetWorthView({ workspaceId, query }: { workspaceId: string; quer
                 ))}
               </tbody>
               <tfoot className="font-mono tabular-nums">
-                <tr className="border-t border-[var(--hairline)] font-semibold">
+                <tr className="border-t border-[var(--hairline)] font-medium">
                   <td className="px-4 py-2 font-sans">Total</td>
                   <td className="px-4 py-2 text-right">{money(debt.totals.startMinor)}</td>
                   <td className="px-4 py-2 text-right">{money(debt.totals.paidMinor)}</td>

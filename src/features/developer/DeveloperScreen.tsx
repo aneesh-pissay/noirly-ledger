@@ -28,7 +28,7 @@ function OnceSecret({ label, value, onDone }: { label: string; value: string; on
 export function DeveloperScreen({ initialWorkspaceId }: { initialWorkspaceId: string }) {
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">API and webhooks</h1>
+      <h1 className="text-2xl font-medium tracking-tight">API and webhooks</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Use Ledger from your own scripts and apps: the same API the app uses, with a personal access token, and webhooks that tell your server when things change. See docs/API.md for the endpoints and how to check a webhook&apos;s signature.
       </p>

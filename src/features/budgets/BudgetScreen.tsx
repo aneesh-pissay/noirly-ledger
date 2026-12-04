@@ -71,7 +71,7 @@ export function BudgetScreen({ workspaceId, baseCurrency }: Props) {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Budgets</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Budgets</h1>
       <TemplatesPanel workspaceId={workspaceId} baseCurrency={baseCurrency} />
       <form
         className="mt-6 grid gap-3 surface grain rounded-[var(--r-lg)] p-4 sm:grid-cols-4 sm:items-end"
@@ -169,7 +169,7 @@ export function BudgetScreen({ workspaceId, baseCurrency }: Props) {
               <div className="flex items-center justify-between gap-3">
                 <p className="text-sm font-medium">{categoryName(row.budget.categoryId)}</p>
                 <p className="font-mono text-xs text-[var(--muted-foreground)]">
-                  <span className="uppercase">{row.budget.period}</span> · {row.periodFrom} to {row.periodTo}
+                  <span className="">{row.budget.period}</span> · {row.periodFrom} to {row.periodTo}
                   {row.budget.renew ? " · renews" : ""}
                 </p>
               </div>

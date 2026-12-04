@@ -35,7 +35,7 @@ export function ReconciliationScreen({ workspaceId, accountsPath }: { workspaceI
   return (
     <PageContainer size="md">
       <Link href={accountsPath} className="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)]">← Accounts</Link>
-      <h1 className="mt-2 text-2xl font-semibold tracking-tight">Reconciliation report</h1>
+      <h1 className="mt-2 text-2xl font-medium tracking-tight">Reconciliation report</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Whether each account still agrees with the last statement it was reconciled to. Accounts are due after {RECONCILE_DUE_DAYS} days.
       </p>
@@ -53,7 +53,7 @@ export function ReconciliationScreen({ workspaceId, accountsPath }: { workspaceI
                 <li key={a.accountId} data-account={a.name} data-status={a.status} className="p-4">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <span className="font-medium">{a.name}{a.archived ? <span className="ml-2 text-xs text-[var(--muted-foreground)]">archived</span> : null}</span>
-                    <span className={`font-mono text-[11px] uppercase ${TONE[a.status]}`}>{RECON_STATUS_LABEL[a.status]}</span>
+                    <span className={`font-mono text-[0.75rem] ${TONE[a.status]}`}>{RECON_STATUS_LABEL[a.status]}</span>
                   </div>
                   <p className="mt-1 text-xs text-[var(--muted-foreground)]">
                     {a.reconciledThrough ? `Through ${a.reconciledThrough} at ${amount(a.reconciledBalanceMinor!, a.currency)} ${a.currency}` : "Not reconciled yet"}

@@ -33,10 +33,10 @@ export function PoolDetail({ workspaceId, poolId, currentUserId, baseCurrency }:
 
   return (
     <PageContainer size="md">
-      <p className="font-mono text-[11px] tracking-[0.2em] text-[var(--accent)]">POOL</p>
+      <p className="font-mono text-[0.75rem] tracking-[0.2em] text-[var(--accent)]">POOL</p>
       <div className="mt-2 flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">
+          <h1 className="text-2xl font-medium tracking-tight">
             {pool?.name ?? "Budget pool"}
           </h1>
           {pool?.description ? (
@@ -69,7 +69,7 @@ export function PoolDetail({ workspaceId, poolId, currentUserId, baseCurrency }:
           <li key={txn.id} className="flex items-center justify-between gap-3 px-4 py-3">
             <div>
               <p className="text-sm text-[var(--foreground)]">{txn.note || "Expense"}</p>
-              <p className="font-mono text-[11px] text-[var(--muted-foreground)]">
+              <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                 {txn.date} · {txn.isPosted ? "posted" : "pending"}
               </p>
             </div>

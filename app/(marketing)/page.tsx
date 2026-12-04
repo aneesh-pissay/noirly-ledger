@@ -110,7 +110,7 @@ export default async function LandingPage() {
             <BrandMark className="size-[4.25rem] md:size-20" />
             <p className="eyebrow mt-7">Personal &amp; shared finance</p>
             <h1 className="display-lg mt-4 text-balance">
-              Every rupee accounted for, without the spreadsheet.
+              Every rupee accounted for, without the spreadsheet
             </h1>
             <p className="lede mt-5 text-center">
               Accounts, budgets, bills and goals for you; shared pools, approvals and reports for your household or
@@ -120,7 +120,7 @@ export default async function LandingPage() {
             <div className="mt-9 w-full max-w-xs">
               <NoirlyLoginButton redirectTo="/home" identityUrl={identityUrl()} />
             </div>
-            <p className="meta mt-4">
+            <p className="field-hint mt-4">
               Opens Noirly Identity in a secure popup ·{" "}
               <Link href="/docs" className="underline-offset-4 hover:text-[var(--text)] hover:underline">
                 Read the docs

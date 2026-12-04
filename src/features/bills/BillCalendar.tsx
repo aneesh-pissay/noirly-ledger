@@ -65,7 +65,7 @@ export function BillCalendar({ workspaceId }: Props) {
 
         {/* The calendar needs room; on a phone the list below says the same. */}
         <div className="hidden overflow-hidden rounded-xl border border-[var(--hairline)] sm:block" aria-hidden="true">
-          <div className="grid grid-cols-7 border-b border-[var(--hairline)] bg-[var(--surface)] text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+          <div className="grid grid-cols-7 border-b border-[var(--hairline)] bg-[var(--surface)] text-[0.75rem] text-[var(--muted-foreground)]">
             {WEEKDAYS.map((d) => <span key={d} className="px-2 py-1.5">{d}</span>)}
           </div>
           {calendarWeeks(month).map((week, w) => (
@@ -79,10 +79,10 @@ export function BillCalendar({ workspaceId }: Props) {
                       </span>
                       <ul className="mt-1 space-y-0.5">
                         {markers.filter((m) => m.date === day).map((m) => (
-                          <li key={`${m.kind}-${m.ruleId}`} className="truncate text-[11px] italic leading-4 text-[var(--balance-negative)]">{markerText(m)}</li>
+                          <li key={`${m.kind}-${m.ruleId}`} className="truncate text-[0.75rem] italic leading-4 text-[var(--balance-negative)]">{markerText(m)}</li>
                         ))}
                         {(byDay.get(day) ?? []).map((item) => (
-                          <li key={item.id} className={`truncate text-[11px] leading-4 ${STATUS_TONE[item.status]}`} title={`${name(item)} · ${money(item.amountMinor, item.currency)} · ${STATUS_LABEL[item.status]}`}>
+                          <li key={item.id} className={`truncate text-[0.75rem] leading-4 ${STATUS_TONE[item.status]}`} title={`${name(item)} · ${money(item.amountMinor, item.currency)} · ${STATUS_LABEL[item.status]}`}>
                             {item.status === "paid" ? "✓ " : ""}{name(item)} <span className="font-mono tabular-nums">{money(item.amountMinor, item.currency)}</span>
                           </li>
                         ))}
@@ -113,7 +113,7 @@ export function BillCalendar({ workspaceId }: Props) {
                 <span className="flex min-w-0 flex-col">
                   <span className="truncate">{name(item)}</span>
                   {item.ruleId ? (
-                    <span className="flex gap-2 text-[11px] text-[var(--muted-foreground)]">
+                    <span className="flex gap-2 text-[0.75rem] text-[var(--muted-foreground)]">
                       {describeReminders(item.reminders) ? <span className="truncate">{describeReminders(item.reminders)}</span> : null}
                       <button type="button" className="underline" aria-label={`Reminders for ${name(item)} on ${item.date}`} onClick={() => setEditing({ id: item.ruleId!, name: name(item), settings: item.reminders ?? null })}>
                         Reminders

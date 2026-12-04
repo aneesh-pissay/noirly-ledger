@@ -81,7 +81,7 @@ export function InsightsView({ workspaceId, query, transactionsHref }: { workspa
         </div>
         {shown.length ? (
           <table aria-label="Category variance" className="w-full text-sm">
-            <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+            <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
               <tr className="border-b border-[var(--hairline)]">
                 <th className="px-4 py-2 text-left">Category</th>
                 <th className="px-4 py-2 text-right">Now</th>
@@ -96,7 +96,7 @@ export function InsightsView({ workspaceId, query, transactionsHref }: { workspa
                   <tr key={v.key} data-variance={v.name} className="border-b border-[var(--hairline)] last:border-0">
                     <td className="px-4 py-2 font-sans">
                       {href ? <Link href={href} className="hover:underline">{v.name}</Link> : v.name}
-                      {v.spike ? <span className="ml-2 rounded bg-[var(--balance-negative)]/15 px-1.5 py-0.5 font-mono text-[10px] uppercase text-[var(--balance-negative)]">spike</span> : null}
+                      {v.spike ? <span className="ml-2 rounded bg-[var(--balance-negative)]/15 px-1.5 py-0.5 font-mono text-[0.75rem] text-[var(--balance-negative)]">spike</span> : null}
                     </td>
                     <td className="px-4 py-2 text-right">{money(v.actualMinor)}</td>
                     <td className="px-4 py-2 text-right">{money(v.expectedMinor)}</td>

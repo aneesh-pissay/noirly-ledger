@@ -115,7 +115,7 @@ export function RulesScreen({ workspaceId, baseCurrency, canManage }: { workspac
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Rules</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Rules</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Fill in new transactions automatically: when the note or merchant matches, set the category, a clean merchant name, tags or a project. Rules run on everything you add or import, top to bottom, and never change what you chose yourself.
       </p>
@@ -131,7 +131,7 @@ export function RulesScreen({ workspaceId, baseCurrency, canManage }: { workspac
                     <p className="font-medium">{i + 1}. {r.name}</p>
                     <p className="text-xs text-[var(--muted-foreground)]">When {d.when}</p>
                     <p className="text-xs">→ {d.then}</p>
-                    <p className="font-mono text-[11px] text-[var(--muted-foreground)]">used {r.appliedCount} time{r.appliedCount === 1 ? "" : "s"}</p>
+                    <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">used {r.appliedCount} time{r.appliedCount === 1 ? "" : "s"}</p>
                   </div>
                   {canManage ? (
                     <span className="flex gap-2 text-xs text-[var(--muted-foreground)]">

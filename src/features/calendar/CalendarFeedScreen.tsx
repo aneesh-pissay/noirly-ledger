@@ -37,7 +37,7 @@ export function CalendarFeedScreen() {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Calendar</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Calendar</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         See bills and due dates in Google Calendar, Apple Calendar or Outlook: each bill on its due date (ticked once paid), and free trials ending and dates to cancel by. It covers last month to {FEED_MONTHS_AHEAD} months ahead, is read-only, and Google refreshes subscribed calendars every few hours.
       </p>

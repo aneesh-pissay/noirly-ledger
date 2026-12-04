@@ -32,10 +32,10 @@ export default async function WorkspaceHomePage({
 
   return (
     <PageContainer size="lg">
-      <p className="font-mono text-[11px] tracking-[0.2em] text-[var(--accent)]">
+      <p className="font-mono text-[0.75rem] tracking-[0.2em] text-[var(--accent)]">
         {PURPOSE_LABEL[purpose].toUpperCase()} · {workspace.role.toUpperCase()}
       </p>
-      <h1 className="mt-2 text-2xl font-semibold tracking-tight">{workspace.name}</h1>
+      <h1 className="mt-2 text-2xl font-medium tracking-tight">{workspace.name}</h1>
       <p className="mt-2 text-sm text-[var(--muted-foreground)]">
         {PURPOSE_DESCRIPTION[purpose]} Base currency{" "}
         <span className="font-mono text-[var(--foreground)]">{workspace.baseCurrency}</span>.

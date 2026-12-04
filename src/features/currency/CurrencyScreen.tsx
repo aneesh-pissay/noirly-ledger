@@ -46,7 +46,7 @@ export function CurrencyScreen({ workspaceId, baseCurrency, fiscalYearStartMonth
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Currency</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Currency</h1>
       <p className="mt-2 text-sm text-[var(--muted-foreground)]">
         Base currency is{" "}
         <span className="font-mono text-[var(--foreground)]">{baseCurrency}</span>. A rate is how many {baseCurrency} 1.00 of

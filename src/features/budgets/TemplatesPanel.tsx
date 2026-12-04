@@ -53,7 +53,7 @@ export function TemplatesPanel({ workspaceId, baseCurrency }: Props) {
         {list.map((template) => (
           <li key={template.id} data-template={template.name} className="flex flex-wrap items-center gap-3 px-4 py-3">
             <div className="min-w-0 flex-1">
-              <p className="text-sm font-medium">{template.name}{template.builtIn ? <span className="ml-2 font-mono text-[10px] text-[var(--muted-foreground)]">BUILT IN</span> : null}</p>
+              <p className="text-sm font-medium">{template.name}{template.builtIn ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">BUILT IN</span> : null}</p>
               <p className="text-xs text-[var(--muted-foreground)]">{template.description}</p>
             </div>
             <Button size="sm" variant="ghost" disabled={apply.isPending} onClick={() => apply.mutate({ id: template.id, needsIncome: template.needsIncome })}>

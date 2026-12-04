@@ -68,7 +68,7 @@ export function ReportsScreen({ workspaceId, kind, baseCurrency, fiscalYearStart
 
   return (
     <PageContainer size="lg">
-      <h1 className="text-2xl font-semibold tracking-tight">Reports</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Reports</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">Amounts are in {baseCurrency}, posted transactions only.</p>
 
       <section aria-label="Report range" className="mt-6 flex flex-wrap items-end gap-3 surface grain rounded-[var(--r-lg)] p-4">

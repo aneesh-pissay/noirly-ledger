@@ -95,7 +95,7 @@ export function ApprovalsInbox({ workspaceId, currentUserId, children }: Props) 
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Approvals</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Approvals</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         {canDecide
           ? "Approve or reject submitted expenses. Spend hits the pool only on approve."
@@ -138,7 +138,7 @@ export function ApprovalsInbox({ workspaceId, currentUserId, children }: Props) 
                 <p className="text-sm text-[var(--foreground)]">
                   {item.transaction.note || "Expense"}
                 </p>
-                <p className="mt-1 font-mono text-[11px] text-[var(--muted-foreground)]">
+                <p className="mt-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {item.submitterName} · {item.transaction.date} · {item.status}
                   {item.ruleName ? ` · ${item.ruleName}` : ""}
                 </p>

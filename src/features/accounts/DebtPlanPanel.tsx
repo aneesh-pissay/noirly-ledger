@@ -62,7 +62,7 @@ export function DebtPlanPanel({ workspaceId }: Props) {
     <tr key={d.id} data-debt={d.name} className="border-t border-[var(--hairline)]">
       <td className="px-3 py-2">
         <span className="block">{d.name}</span>
-        <span className="block text-[11px] text-[var(--muted-foreground)]">
+        <span className="block text-[0.75rem] text-[var(--muted-foreground)]">
           {d.kind === "card" ? "Card" : "Loan"}
           {d.fromSchedule ? " · from its schedule" : ""}
           {d.needsTerms ? " · add its rate and EMI to count it" : ""}
@@ -121,7 +121,7 @@ export function DebtPlanPanel({ workspaceId }: Props) {
       <div className="space-y-5 px-6 pb-6">
         <div className="overflow-x-auto rounded-xl border border-[var(--hairline)]">
           <table aria-label="Debts" className="w-full text-sm">
-            <thead className="bg-[var(--surface)] text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+            <thead className="bg-[var(--surface)] text-[0.75rem] text-[var(--muted-foreground)]">
               <tr>
                 <th className="px-3 py-2 text-left font-normal">Debt</th>
                 <th className="px-3 py-2 text-right font-normal">Owed</th>

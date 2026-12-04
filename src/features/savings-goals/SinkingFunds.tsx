@@ -104,7 +104,7 @@ export function SinkingFunds({ workspaceId, baseCurrency }: Props) {
     <section aria-label="Sinking funds" className="mt-10 space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 className="text-lg font-semibold tracking-tight">Sinking funds</h2>
+          <h2 className="text-lg font-medium tracking-tight">Sinking funds</h2>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             {perMonth.size
               ? `Set aside ${[...perMonth].map(([c, m]) => money(m, c)).join(" + ")} a month to have each one ready in time.`

@@ -99,7 +99,7 @@ export function PoolRulesPanel({ workspaceId, pool, currentUserId, baseCurrency 
               </label>
             ))}
           </fieldset>
-          <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+          <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
             Save pool rules
           </button>
           {save.error ? <p role="alert" className="text-sm text-[var(--balance-negative)]">{save.error.message}</p> : null}

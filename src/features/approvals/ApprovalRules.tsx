@@ -176,7 +176,7 @@ export function ApprovalRules({ workspaceId, baseCurrency, canManage }: { worksp
             ) : null}
           </fieldset>
           <div className="flex gap-2">
-            <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+            <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
               {editingId ? "Save rule" : "Add rule"}
             </button>
             {editingId ? (

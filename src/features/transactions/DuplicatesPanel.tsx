@@ -56,7 +56,7 @@ export function DuplicatesPanel({ workspaceId, accountName }: Props) {
         <ul className="mt-3 divide-y divide-[var(--hairline)]">
           {pairs.map(({ first, second, reason }) => (
             <li key={`${first.id}-${second.id}`} data-duplicate-pair={`${first.id}-${second.id}`} className="space-y-1 py-2 text-sm">
-              <p className="text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">{WHY[reason]}</p>
+              <p className="text-[0.75rem] text-[var(--muted-foreground)]">{WHY[reason]}</p>
               {line(first)}
               {line(second)}
               <div className="flex gap-3 pt-1 text-xs">

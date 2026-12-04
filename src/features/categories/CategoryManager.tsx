@@ -59,7 +59,7 @@ export function CategoryManager({ workspaceId }: Props) {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Categories</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Categories</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Put subcategories inside a category to split it up. A budget on a category covers its subcategories too.
       </p>
@@ -113,7 +113,7 @@ export function CategoryManager({ workspaceId }: Props) {
               />
               <span className="truncate">{category.name}</span>
               {category.isSystem ? (
-                <span className="font-mono text-[10px] text-[var(--muted-foreground)]">SYSTEM</span>
+                <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">SYSTEM</span>
               ) : null}
             </span>
             <span className="flex shrink-0 items-center gap-3">

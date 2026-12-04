@@ -179,7 +179,7 @@ export function EmiPanel({ workspaceId, baseCurrency }: Props) {
             {list.map((plan) => (
               <li key={plan.id} data-emi={plan.name} className="flex flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3 text-sm">
                 <div className="min-w-0 flex-1">
-                  <p className="font-medium">{plan.name}{plan.closed ? <span className="ml-2 font-mono text-[10px] text-[var(--muted-foreground)]">PAID OFF</span> : null}</p>
+                  <p className="font-medium">{plan.name}{plan.closed ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">PAID OFF</span> : null}</p>
                   <p className="text-xs text-[var(--muted-foreground)]">
                     {money(plan.monthlyMinor, plan.currency)} a month · {plan.paidCount} of {plan.months} paid
                     {plan.nextDate ? ` · next ${plan.nextDate}` : ""}

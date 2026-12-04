@@ -42,8 +42,8 @@ export function ScheduledExports({ workspaceId, kind, currentUserId }: { workspa
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <p className="font-medium">
                   {s.name}
-                  <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">{FORMAT_LABEL[s.format]}</span>
-                  {s.paused ? <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">paused</span> : null}
+                  <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">{FORMAT_LABEL[s.format]}</span>
+                  {s.paused ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">paused</span> : null}
                 </p>
                 <span className="flex gap-3 text-xs text-[var(--muted-foreground)]">
                   <button type="button" className="underline" disabled={change.isPending} onClick={() => change.mutate(() => api.sendScheduledExport(workspaceId, s.id))}>Send now</button>
@@ -119,7 +119,7 @@ export function ScheduledExports({ workspaceId, kind, currentUserId }: { workspa
         ) : (
           <p className="text-xs text-[var(--muted-foreground)]">It&apos;s emailed to you.</p>
         )}
-        <button type="submit" disabled={create.isPending} className="h-9 rounded-md bg-[var(--accent)] px-3 text-xs font-semibold text-[var(--accent-ink)]">Schedule it</button>
+        <button type="submit" disabled={create.isPending} className="h-9 rounded-md bg-[var(--accent)] px-3 text-xs font-medium text-[var(--accent-ink)]">Schedule it</button>
       </form>
       {error ? <p role="alert" className="text-sm text-[var(--balance-negative)]">{error.message}</p> : null}
     </section>

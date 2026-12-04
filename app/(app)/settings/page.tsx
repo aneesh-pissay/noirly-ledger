@@ -7,7 +7,7 @@ export default async function SettingsPage() {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Settings</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Settings</h1>
       <dl className="mt-6 space-y-4 surface grain rounded-[var(--r-lg)] p-5 text-sm">
         <div>
           <dt className="text-[var(--muted-foreground)]">Display name</dt>

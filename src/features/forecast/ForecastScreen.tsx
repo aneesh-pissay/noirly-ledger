@@ -87,7 +87,7 @@ export function ForecastScreen({ workspaceId }: Props) {
   if (!data || !rows) {
     return (
       <PageContainer size="lg">
-        <h1 className="text-2xl font-semibold tracking-tight">Forecast</h1>
+        <h1 className="text-2xl font-medium tracking-tight">Forecast</h1>
         <p className="mt-4 text-sm text-[var(--muted-foreground)]">Loading the forecast…</p>
       </PageContainer>
     );
@@ -99,7 +99,7 @@ export function ForecastScreen({ workspaceId }: Props) {
     <PageContainer size="lg">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Forecast</h1>
+          <h1 className="text-2xl font-medium tracking-tight">Forecast</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             Where cash is heading from next month, if months go like {basis === "recent" ? `the last ${data.lookbackMonths} (${data.from} to ${data.to})` : "your budgets say (recent months where there's no budget)"}. Try changes to see what they&apos;d do.
           </p>
@@ -247,7 +247,7 @@ export function ForecastScreen({ workspaceId }: Props) {
               <li key={line.categoryId} className="flex justify-between gap-3 py-2">
                 <span>
                   {categoryName(line.categoryId)}
-                  {line.source === "budget" ? <span className="ml-2 font-mono text-[10px] text-[var(--muted-foreground)]">BUDGET</span> : null}
+                  {line.source === "budget" ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">BUDGET</span> : null}
                 </span>
                 <span className="font-mono tabular-nums">{money(line.monthlyMinor, currency)}</span>
               </li>

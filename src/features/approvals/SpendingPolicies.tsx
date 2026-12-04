@@ -95,7 +95,7 @@ export function SpendingPolicies({ workspaceId, baseCurrency, canManage }: { wor
               <div className="min-w-0">
                 <p className="text-sm font-medium">
                   {p.name}
-                  <span className={`ml-2 rounded px-1.5 py-0.5 font-mono text-[10px] uppercase ${p.enforcement === "block" ? "bg-[var(--balance-negative)]/15 text-[var(--balance-negative)]" : "bg-[var(--accent)]/15 text-[var(--accent)]"}`}>
+                  <span className={`ml-2 rounded px-1.5 py-0.5 font-mono text-[0.75rem] ${p.enforcement === "block" ? "bg-[var(--balance-negative)]/15 text-[var(--balance-negative)]" : "bg-[var(--accent)]/15 text-[var(--accent)]"}`}>
                     {p.enforcement === "block" ? "Blocks" : "Flags"}
                   </span>
                 </p>
@@ -165,7 +165,7 @@ export function SpendingPolicies({ workspaceId, baseCurrency, canManage }: { wor
             </fieldset>
           ) : null}
           <div className="flex gap-2">
-            <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+            <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
               {editingId ? "Save policy" : "Add policy"}
             </button>
             {editingId ? (

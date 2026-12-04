@@ -36,7 +36,7 @@ export function NotificationBell() {
       >
         Alerts
         {unread > 0 ? (
-          <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--accent)] px-1 font-mono text-[10px] text-[var(--accent-ink)]">
+          <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--accent)] px-1 font-mono text-[0.75rem] text-[var(--accent-ink)]">
             {unread}
           </span>
         ) : null}
@@ -46,7 +46,7 @@ export function NotificationBell() {
         // which overrode `absolute` and left the panel inside the 56px header.
         <div className="absolute right-0 top-full z-50 mt-2 w-80">
         <div className="overflow-hidden surface grain rounded-[var(--r-lg)] shadow-xl">
-          <p className="border-b border-[var(--hairline)] px-3 py-2 font-mono text-[10px] uppercase tracking-wide text-[var(--muted-foreground)]">
+          <p className="border-b border-[var(--hairline)] px-3 py-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             Notifications
           </p>
           <ul className="max-h-80 overflow-y-auto">

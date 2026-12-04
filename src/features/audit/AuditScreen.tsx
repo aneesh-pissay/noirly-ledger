@@ -35,7 +35,7 @@ export function AuditScreen({ workspaceId }: { workspaceId: string }) {
     <PageContainer size="lg">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Audit history</h1>
+          <h1 className="text-2xl font-medium tracking-tight">Audit history</h1>
           <p className="mt-1 max-w-2xl text-sm text-[var(--muted-foreground)]">
             Every change to this workspace&apos;s money: transactions, budgets, approvals, bills paid, goal and pool contributions, and members. Entries are never changed or removed, and each is sealed with the one before it, so any tampering shows when you check.
           </p>

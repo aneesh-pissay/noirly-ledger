@@ -130,7 +130,7 @@ export function PoolContributions({ workspaceId, poolId, currentUserId, baseCurr
 
       {data.standings.length ? (
         <table className="w-full text-left text-xs">
-          <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+          <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <tr>
               <th className="py-1">Member</th>
               {hasShares ? <th className="py-1 text-right">Share</th> : null}
@@ -175,7 +175,7 @@ export function PoolContributions({ workspaceId, poolId, currentUserId, baseCurr
         <input aria-label={`Amount put in (${baseCurrency})`} required inputMode="decimal" placeholder={baseCurrency} value={amount} onChange={(e) => setAmount(e.target.value)} className={`${field} w-28`} />
         <input aria-label="Date put in" type="date" required value={date} onChange={(e) => setDate(e.target.value)} className={field} />
         <input aria-label="Contribution note" maxLength={200} placeholder="Note (optional)" value={note} onChange={(e) => setNote(e.target.value)} className={`${field} min-w-0 flex-1`} />
-        <button type="submit" disabled={add.isPending} className="h-9 rounded-md bg-[var(--accent)] px-3 text-xs font-semibold text-[var(--accent-ink)]">Add</button>
+        <button type="submit" disabled={add.isPending} className="h-9 rounded-md bg-[var(--accent)] px-3 text-xs font-medium text-[var(--accent-ink)]">Add</button>
       </form>
 
       {data.contributions.length ? (

@@ -107,7 +107,7 @@ export function LoansPanel({ workspaceId }: Props) {
         {showing === loan.id ? (
           <div className="max-h-80 overflow-auto rounded-lg border border-[var(--hairline)]">
             <table aria-label={`${loan.name} schedule`} className="w-full text-right text-xs">
-              <thead className="sticky top-0 bg-[var(--surface)] text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+              <thead className="sticky top-0 bg-[var(--surface)] text-[0.75rem] text-[var(--muted-foreground)]">
                 <tr>
                   <th className="px-3 py-2 text-left font-normal">EMI</th>
                   <th className="px-3 py-2 text-left font-normal">Date</th>

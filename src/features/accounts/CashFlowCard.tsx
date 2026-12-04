@@ -108,7 +108,7 @@ export function CashFlowCard({ flow, currency }: { flow: CashFlow; currency: str
               ))}
             </div>
           ) : null}
-          <div className="mt-1 flex justify-between font-mono text-[11px] text-[var(--muted-foreground)]">
+          <div className="mt-1 flex justify-between font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <span>{points[0]?.date}</span>
             <span>{points.at(-1)?.date}</span>
           </div>

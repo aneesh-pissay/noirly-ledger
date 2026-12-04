@@ -82,8 +82,8 @@ export function DepartmentsScreen({ workspaceId, baseCurrency, canManage }: { wo
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <p className="text-sm font-medium">
           {d.name}
-          {team ? <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">team</span> : null}
-          {d.archived ? <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">archived</span> : null}
+          {team ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">team</span> : null}
+          {d.archived ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">archived</span> : null}
         </p>
         <p className="font-mono text-sm tabular-nums">
           {money(d.spentMinor)}
@@ -155,7 +155,7 @@ export function DepartmentsScreen({ workspaceId, baseCurrency, canManage }: { wo
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Departments</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Departments</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Budgets for departments, their teams and projects. A department&apos;s spending includes its teams&apos;. Expenses go to the submitter&apos;s team or department unless they pick another.
       </p>
@@ -216,7 +216,7 @@ export function DepartmentsScreen({ workspaceId, baseCurrency, canManage }: { wo
             </fieldset>
           ) : null}
           <div className="flex gap-2">
-            <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+            <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
               {editingId ? "Save" : "Add"}
             </button>
             {editingId ? (

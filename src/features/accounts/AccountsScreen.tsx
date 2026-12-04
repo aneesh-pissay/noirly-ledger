@@ -109,14 +109,14 @@ export function AccountsScreen({ workspaceId, baseCurrency, transactionsPath = "
       <div className="text-right">
         <MoneyText amountMinor={account.balanceMinor} currency={account.currency}
           tone={isLiability(account.kind) ? (account.balanceMinor > 0 ? "negative" : "default") : account.balanceMinor < 0 ? "negative" : "default"} />
-        {isLiability(account.kind) ? <p className="text-[11px] text-[var(--muted-foreground)]">owed</p> : null}
+        {isLiability(account.kind) ? <p className="text-[0.75rem] text-[var(--muted-foreground)]">owed</p> : null}
         {account.pendingCount ? (
-          <p className="font-mono text-[11px] text-[var(--muted-foreground)]">
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             {amount(account.clearedBalanceMinor, account.currency)} cleared · {account.pendingCount} pending
           </p>
         ) : null}
         {account.reconciledThrough ? (
-          <p className="text-[11px] text-[var(--muted-foreground)]">Reconciled through {account.reconciledThrough}</p>
+          <p className="text-[0.75rem] text-[var(--muted-foreground)]">Reconciled through {account.reconciledThrough}</p>
         ) : null}
       </div>
       <div className="flex gap-2">
@@ -173,7 +173,7 @@ export function AccountsScreen({ workspaceId, baseCurrency, transactionsPath = "
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Accounts</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Accounts</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Pick an account when you add a transaction and its balance follows. Each account keeps its own currency.
       </p>

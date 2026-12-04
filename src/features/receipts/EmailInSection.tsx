@@ -31,7 +31,7 @@ export function EmailInSection({ workspaceId }: { workspaceId: string }) {
           <div className="flex flex-wrap items-center gap-2">
             <input aria-label="Forwarding address" readOnly value={address.email} onFocus={(e) => e.currentTarget.select()} className="h-9 min-w-0 flex-1 rounded-md border border-[var(--hairline)] bg-[var(--surface-2)] px-2 font-mono text-xs" />
             <Button type="button" variant="ghost" onClick={() => void navigator.clipboard.writeText(address.email).then(() => setCopied(true), () => setCopied(false))}>{copied ? "Copied" : "Copy"}</Button>
-            {address.enabled ? null : <span className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">off</span>}
+            {address.enabled ? null : <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">off</span>}
           </div>
           {data.canManage ? (
             <div className="flex flex-wrap items-center gap-4 text-xs">

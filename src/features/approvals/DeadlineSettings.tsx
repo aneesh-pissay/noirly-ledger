@@ -94,7 +94,7 @@ export function DeadlineSettings({ workspaceId, settings, canManage }: { workspa
           </label>
         </fieldset>
         {canManage ? (
-          <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-semibold text-[var(--accent-ink)]">
+          <button type="submit" disabled={save.isPending} className="h-10 rounded-lg bg-[var(--accent)] px-4 text-sm font-medium text-[var(--accent-ink)]">
             {save.isSuccess && !save.isPending ? "Saved" : "Save deadlines"}
           </button>
         ) : null}

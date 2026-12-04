@@ -332,7 +332,7 @@ export function TransactionComposer({ workspaceId, baseCurrency }: Props) {
         {isTransfer ? null : lines ? (
           <fieldset aria-label="Split" className="space-y-2 rounded-[var(--r-md)] border border-[var(--hairline)] p-3">
             <div className="flex items-baseline justify-between">
-              <legend className="text-xs uppercase tracking-wide text-[var(--muted-foreground)]">Split across categories</legend>
+              <legend className="text-xs text-[var(--muted-foreground)]">Split across categories</legend>
               <button type="button" className="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)]" onClick={() => setLines(null)}>
                 Use one category
               </button>
@@ -455,7 +455,7 @@ export function TransactionComposer({ workspaceId, baseCurrency }: Props) {
         </div>
         {!isTransfer ? (
           <details className="group rounded-[var(--r-md)] border border-[var(--hairline)] px-3 py-2" open={gstOn || undefined}>
-            <summary className="cursor-pointer text-xs uppercase tracking-wide text-[var(--muted-foreground)]">GST{gstOn ? ` · ${gstLine}` : ""}</summary>
+            <summary className="cursor-pointer text-xs text-[var(--muted-foreground)]">GST{gstOn ? ` · ${gstLine}` : ""}</summary>
             <label className="mt-2 flex items-center gap-2 text-sm">
               <input type="checkbox" {...form.register("gstOn")} />
               This amount includes GST
@@ -484,7 +484,7 @@ export function TransactionComposer({ workspaceId, baseCurrency }: Props) {
                 </div>
                 <div>
                   <Label htmlFor="gst-gstin">Supplier GSTIN (optional)</Label>
-                  <Input id="gst-gstin" className="font-mono uppercase" maxLength={20} {...form.register("gstin")} />
+                  <Input id="gst-gstin" className="font-mono" maxLength={20} {...form.register("gstin")} />
                 </div>
                 <div>
                   <Label htmlFor="gst-hsn">HSN or SAC (optional)</Label>
@@ -499,7 +499,7 @@ export function TransactionComposer({ workspaceId, baseCurrency }: Props) {
           </details>
         ) : null}
         <details className="group rounded-[var(--r-md)] border border-[var(--hairline)] px-3 py-2">
-          <summary className="cursor-pointer text-xs uppercase tracking-wide text-[var(--muted-foreground)]">UPI details</summary>
+          <summary className="cursor-pointer text-xs text-[var(--muted-foreground)]">UPI details</summary>
           <div className="mt-2 grid grid-cols-2 gap-3">
             <div>
               <Label htmlFor="upi-ref">UPI reference</Label>
@@ -542,7 +542,7 @@ export function TransactionComposer({ workspaceId, baseCurrency }: Props) {
             onChange={(event) => onFile(event.target.files?.[0])}
           />
           {receipt ? (
-            <p className="mt-1 font-mono text-[11px] text-[var(--balance-positive)]">Receipt attached</p>
+            <p className="mt-1 font-mono text-[0.75rem] text-[var(--balance-positive)]">Receipt attached</p>
           ) : null}
         </div>
         {open ? (

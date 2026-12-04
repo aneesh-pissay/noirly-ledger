@@ -138,7 +138,7 @@ export function TransactionScreen({
     <PageContainer size="lg">
       <div className="flex items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">
+          <h1 className="text-2xl font-medium tracking-tight">
             {recurringOnly ? "Recurring" : "Transactions"}
           </h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
@@ -199,7 +199,7 @@ export function TransactionScreen({
       ) : null}
 
       <div className="mt-6 overflow-hidden rounded-xl border border-[var(--hairline)]">
-        <div className="grid grid-cols-[8.5rem_minmax(0,1fr)_minmax(0,1fr)_minmax(0,2fr)_6rem_6rem_7rem_9rem] gap-x-3 border-b border-[var(--hairline)] bg-[var(--surface)] px-4 py-3 text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+        <div className="grid grid-cols-[8.5rem_minmax(0,1fr)_minmax(0,1fr)_minmax(0,2fr)_6rem_6rem_7rem_9rem] gap-x-3 border-b border-[var(--hairline)] bg-[var(--surface)] px-4 py-3 text-[0.75rem] text-[var(--muted-foreground)]">
           <span className="flex items-center gap-2">
             <input
               type="checkbox"
@@ -268,7 +268,7 @@ export function TransactionScreen({
                         {txn.note ?? (txn.merchant ? null : "—")}
                       </span>
                       {txn.projectId || txn.tags.length ? (
-                        <span className="flex gap-2 truncate text-[11px] leading-4">
+                        <span className="flex gap-2 truncate text-[0.75rem] leading-4">
                           {txn.projectId ? (
                             <Link href={`${base}?project=${txn.projectId}`} className="hover:underline">{projectName(txn.projectId)}</Link>
                           ) : null}

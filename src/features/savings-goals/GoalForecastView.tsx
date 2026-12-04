@@ -28,7 +28,7 @@ export function GoalForecastView({ forecast, currency, targetDate, goalId, goalN
 
   return (
     <div className="mt-3 space-y-2">
-      <ol aria-label="Milestones" className="grid grid-cols-4 gap-2 text-[11px]">
+      <ol aria-label="Milestones" className="grid grid-cols-4 gap-2 text-[0.75rem]">
         {forecast.milestones.map((m) => (
           <li key={m.percent} data-milestone={m.percent} data-reached={m.reached} className={m.reached ? "text-[var(--balance-positive)]" : "text-[var(--muted-foreground)]"}>
             <span className="block font-medium">{m.reached ? "✓ " : ""}{m.percent === 100 ? "Done" : `${m.percent}%`}</span>

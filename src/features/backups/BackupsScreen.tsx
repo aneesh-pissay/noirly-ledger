@@ -36,7 +36,7 @@ export function BackupsScreen({ initialWorkspaceId }: { initialWorkspaceId: stri
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Export, backups and retention</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Export, backups and retention</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Everything in a workspace as one JSON file: accounts, transactions (notes included), budgets, goals, bills, approvals, rules, members and the audit history. Secrets and receipt files themselves aren&apos;t in it. Only those who run the workspace can export it or keep backups.
       </p>

@@ -99,7 +99,7 @@ export function ImportScreen({ workspaceId, baseCurrency, transactionsPath }: Pr
     <PageContainer size="lg">
       <div className="flex items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Import a statement</h1>
+          <h1 className="text-2xl font-medium tracking-tight">Import a statement</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">A CSV or Excel (.xlsx) file from your bank or card. Nothing is added until you&apos;ve looked it over, and an import can be undone.</p>
         </div>
         <Link href={transactionsPath} className="text-sm underline">Back to transactions</Link>
@@ -218,7 +218,7 @@ export function ImportScreen({ workspaceId, baseCurrency, transactionsPath }: Pr
             </CardHeader>
             <div className="max-h-[28rem] overflow-auto">
               <table aria-label="Statement rows" className="w-full text-left text-sm">
-                <thead className="sticky top-0 bg-[var(--surface)] text-[11px] uppercase tracking-wide text-[var(--muted-foreground)]">
+                <thead className="sticky top-0 bg-[var(--surface)] text-[0.75rem] text-[var(--muted-foreground)]">
                   <tr>
                     <th className="px-3 py-2 font-normal"><span className="sr-only">Include</span></th>
                     <th className="px-3 py-2 font-normal">Line</th>
@@ -250,7 +250,7 @@ export function ImportScreen({ workspaceId, baseCurrency, transactionsPath }: Pr
                       <td className="max-w-[20rem] truncate px-3 py-1.5">
                         {row.description || "—"}
                         {row.rule ? (
-                          <span data-rule-match className="block text-[11px] text-[var(--accent)]" title={`Rules: ${row.rule.names.join(", ")}`}>
+                          <span data-rule-match className="block text-[0.75rem] text-[var(--accent)]" title={`Rules: ${row.rule.names.join(", ")}`}>
                             → {[row.rule.merchant, categories.data?.categories.find((c) => c.id === row.rule!.categoryId)?.name].filter(Boolean).join(" · ") || row.rule.names.join(", ")}
                           </span>
                         ) : null}

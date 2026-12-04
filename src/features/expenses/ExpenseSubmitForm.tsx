@@ -163,8 +163,8 @@ export function ExpenseSubmitForm({
 
   return (
     <PageContainer size="sm">
-      <p className="font-mono text-[11px] tracking-[0.2em] text-[var(--accent)]">EXPENSE</p>
-      <h1 className="mt-2 text-2xl font-semibold tracking-tight">Submit expense</h1>
+      <p className="font-mono text-[0.75rem] tracking-[0.2em] text-[var(--accent)]">EXPENSE</p>
+      <h1 className="mt-2 text-2xl font-medium tracking-tight">Submit expense</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Submitted spend waits for an approver before it hits the pool.
       </p>
@@ -263,7 +263,7 @@ export function ExpenseSubmitForm({
             onChange={(event) => void onFile(event.target.files?.[0])}
           />
           {receipt ? (
-            <p className="mt-1 font-mono text-[11px] text-[var(--balance-positive)]">Attached</p>
+            <p className="mt-1 font-mono text-[0.75rem] text-[var(--balance-positive)]">Attached</p>
           ) : null}
         </div>
         <label className="flex items-start gap-2 text-sm">

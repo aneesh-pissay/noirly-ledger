@@ -51,14 +51,14 @@ export function ProjectsScreen({ workspaceId, baseCurrency }: Props) {
       <div className="text-right font-mono text-sm tabular-nums">
         <p>
           {money(project.spentMinor)}{" "}
-          <span className="text-[11px] text-[var(--muted-foreground)]">{project.budgetMinor !== null ? `of ${money(project.budgetMinor)}` : "spent"}</span>
+          <span className="text-[0.75rem] text-[var(--muted-foreground)]">{project.budgetMinor !== null ? `of ${money(project.budgetMinor)}` : "spent"}</span>
         </p>
         {project.budgetMinor !== null ? (
-          <p className={`text-[11px] ${project.spentMinor > project.budgetMinor ? "text-[var(--balance-negative)]" : "text-[var(--muted-foreground)]"}`}>
+          <p className={`text-[0.75rem] ${project.spentMinor > project.budgetMinor ? "text-[var(--balance-negative)]" : "text-[var(--muted-foreground)]"}`}>
             {project.spentMinor > project.budgetMinor ? `over by ${money(project.spentMinor - project.budgetMinor)}` : `${money(project.budgetMinor - project.spentMinor)} left`}
           </p>
         ) : null}
-        {project.incomeMinor ? <p className="text-[11px] text-[var(--muted-foreground)]">{money(project.incomeMinor)} in</p> : null}
+        {project.incomeMinor ? <p className="text-[0.75rem] text-[var(--muted-foreground)]">{money(project.incomeMinor)} in</p> : null}
       </div>
       <div className="flex gap-2">
         <button type="button" className="text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)]" disabled={change.isPending}
@@ -87,7 +87,7 @@ export function ProjectsScreen({ workspaceId, baseCurrency }: Props) {
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Projects</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Projects</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">
         Group spending that crosses categories, like a trip or a renovation. Pick a project when you add a transaction.
       </p>

@@ -120,7 +120,7 @@ export function ReceiptInboxScreen({ workspaceId, transactionsPath }: Props) {
     <PageContainer size="lg">
       <div className="flex items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Match receipts</h1>
+          <h1 className="text-2xl font-medium tracking-tight">Match receipts</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             Upload receipts in bulk, then attach each to its transaction by amount and date. Dates, amounts and shops are read from file names like &ldquo;2026-10-01 Swiggy 450.pdf&rdquo;; type in any that are missing.
           </p>

@@ -62,7 +62,7 @@ export function PoolList({ workspaceId, baseCurrency }: Props) {
     <PageContainer size="md">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight">Budget pools</h1>
+          <h1 className="text-2xl font-medium tracking-tight">Budget pools</h1>
           <p className="mt-1 text-sm text-[var(--muted-foreground)]">
             Team spend posts to a pool only after approval.
           </p>
@@ -162,8 +162,8 @@ export function PoolList({ workspaceId, baseCurrency }: Props) {
             >
               <p className="text-sm font-medium text-[var(--foreground)]">
                 {pool.name}
-                {pool.template ? <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">{POOL_TEMPLATE_INFO[pool.template].label}</span> : null}
-                {pool.periodStart || pool.periodEnd ? <span className="ml-2 font-mono text-[10px] text-[var(--muted-foreground)]">{pool.periodStart ?? "…"} → {pool.periodEnd ?? "…"}</span> : null}
+                {pool.template ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">{POOL_TEMPLATE_INFO[pool.template].label}</span> : null}
+                {pool.periodStart || pool.periodEnd ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">{pool.periodStart ?? "…"} → {pool.periodEnd ?? "…"}</span> : null}
               </p>
               {pool.description ? (
                 <p className="mt-1 text-xs text-[var(--muted-foreground)]">{pool.description}</p>

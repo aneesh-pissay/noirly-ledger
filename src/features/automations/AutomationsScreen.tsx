@@ -87,14 +87,14 @@ export function AutomationsScreen({ workspaceId, canManage }: { workspaceId: str
 
   return (
     <PageContainer size="md">
-      <h1 className="text-2xl font-semibold tracking-tight">Automations</h1>
+      <h1 className="text-2xl font-medium tracking-tight">Automations</h1>
       <p className="mt-1 text-sm text-[var(--muted-foreground)]">Things Ledger does for you on a schedule: send a digest, keep budgets in line with what you really spend, or sweep what&apos;s left over into a goal. Budget changes show in each budget&apos;s history.</p>
 
       <section aria-label="Automations" className="mt-6 space-y-3">
         {list.length ? list.map((a) => (
           <article key={a.id} data-automation={a.name} className={`surface grain rounded-[var(--r-lg)] p-4 text-sm ${a.paused ? "opacity-60" : ""}`}>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <p className="font-medium">{a.name}{a.paused ? <span className="ml-2 font-mono text-[10px] uppercase text-[var(--muted-foreground)]">paused</span> : null}</p>
+              <p className="font-medium">{a.name}{a.paused ? <span className="ml-2 font-mono text-[0.75rem] text-[var(--muted-foreground)]">paused</span> : null}</p>
               {canManage ? (
                 <span className="flex gap-3 text-xs text-[var(--muted-foreground)]">
                   <button type="button" className="underline" disabled={change.isPending} onClick={() => change.mutate(() => api.runAutomation(workspaceId, a.id))}>Run now</button>
@@ -186,7 +186,7 @@ export function AutomationsScreen({ workspaceId, canManage }: { workspaceId: str
                   </label>
                 )) : <span className="text-[var(--muted-foreground)]">No monthly budgets yet.</span>}
               </div>
-              <p className="text-[11px] text-[var(--muted-foreground)]">Months with no spending count as zero; a budget with nothing spent at all is left as it is.</p>
+              <p className="text-[0.75rem] text-[var(--muted-foreground)]">Months with no spending count as zero; a budget with nothing spent at all is left as it is.</p>
             </fieldset>
           ) : null}
 

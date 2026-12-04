@@ -121,7 +121,7 @@ export function TrendsView({ workspaceId, query, transactionsHref }: { workspace
           <DownloadCsv name={`trends-${query.from}_${query.to}`} columns={COLUMNS} rows={data.rows} currency={data.baseCurrency} />
         </div>
         <table aria-label="Trends by period" className="w-full text-sm">
-          <thead className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
+          <thead className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">
             <tr className="border-b border-[var(--hairline)]">
               <th className="px-4 py-2 text-left">Period</th>
               <th className="px-4 py-2 text-right">Income</th>
